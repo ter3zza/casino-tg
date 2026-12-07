@@ -1,0 +1,6 @@
+{
+  "name": "Аура Клуб",
+  "description": "Социальный игровой клуб для Telegram Mini App: Покер, Дурак, Блэкджек, Плинко, Минёр, Раш и Скачки на виртуальные фишки и Telegram Stars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
